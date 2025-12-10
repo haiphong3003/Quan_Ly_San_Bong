@@ -1,0 +1,158 @@
+/* CSS chính cho trang quản trị */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #2f3640;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .app-header {
+    background-color: #2f3640;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+  }
+  
+  .app-nav__item {
+    color: white;
+    font-size: 20px;
+    padding: 0 15px;
+    transition: 0.3s;
+  }
+  
+  .app-nav__item:hover {
+    color: #fbc531;
+  }
+  
+  .app-sidebar {
+    background-color: #353b48;
+    color: white;
+    width: 250px;
+    position: fixed;
+    height: 100%;
+    padding-top: 20px;
+  }
+  
+  .app-sidebar__user {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+  }
+  
+  .app-sidebar__user-avatar {
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .app-menu__item {
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: 0.2s;
+  }
+  
+  .app-menu__item:hover,
+  .app-menu__item.active {
+    background-color: #40739e;
+  }
+  
+  .app-menu__icon {
+    margin-right: 10px;
+    font-size: 18px;
+  }
+  
+  .main {
+    margin-left: 250px;
+    padding: 20px;
+  }
+  
+  .app-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dcdde1;
+  }
+  
+  .widget-small {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .widget-small .icon {
+    margin-right: 15px;
+    font-size: 36px;
+  }
+  
+  .widget-small .info {
+    flex-grow: 1;
+  }
+  
+  .tile {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .table th, .table td {
+    padding: 10px;
+    border: 1px solid #dcdde1;
+    text-align: left;
+  }
+  
+  .badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+  }
+  
+  .bg-info { background-color: #00a8ff; }
+  .bg-warning { background-color: #fbc531; }
+  .bg-success { background-color: #4cd137; }
+  .bg-danger { background-color: #e84118; }
+  
+  .tag {
+    padding: 5px 10px;
+    border-radius: 3px;
+    color: white;
+    font-size: 13px;
+  }
+  
+  .tag-success { background-color: #44bd32; }
+  .tag-warning { background-color: #e1b12c; }
+  .tag-primary { background-color: #487eb0; }
+  .tag-danger { background-color: #c23616; }
+  
+  #clock {
+    font-weight: bold;
+    font-size: 14px;
+    color: #2f3640;
+  }
+  
+  .text-center {
+    text-align: center;
+    margin-top: 20px;
+    color: #888;
+    font-size: 14px;
+  }
+  

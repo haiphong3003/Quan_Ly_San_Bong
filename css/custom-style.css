@@ -1,0 +1,268 @@
+/* Custom styles for TOP1DATSAN */
+
+/* General Styles */
+:root {
+  --primary-color: #ee1e46;        /* Màu đỏ chủ đạo */
+  --secondary-color: #ee1e46;      /* Màu đỏ phụ */
+  --accent-color: #ee1e46;         /* Màu nhấn */
+  --text-light: #ffffff;           /* Màu chữ sáng */
+  --text-dark: #ffffff;            /* Màu chữ tối cũng để trắng */
+  --background-dark: #222;         /* Màu nền tối chính */
+  --background-darker: #1a1a1a;    /* Màu nền tối hơn */
+  --shadow: 0 2px 15px rgba(0,0,0,0.3);
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  color: var(--text-light);
+  background: var(--background-dark);
+}
+
+/* Hero Section */
+.hero.overlay {
+  position: relative;
+  padding: 150px 0;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero.overlay:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+/* Features Section */
+.features-section {
+  padding: 80px 0;
+  background: var(--background-darker);
+}
+
+.heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-light);
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.feature-card {
+  background: var(--background-dark);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+  height: 100%;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+}
+
+.feature-card h4 {
+  color: var(--text-light);
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+/* Match Widget Styles */
+.widget-next-match {
+  background: var(--background-dark);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.widget-title h3 {
+  color: var(--text-light);
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+.widget-vs {
+  padding: 30px 0;
+}
+
+.team-1 img, .team-2 img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.vs span {
+  background: var(--primary-color);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+/* Table Styles */
+.custom-table {
+  background: var(--background-dark);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.custom-table thead th {
+  background: var(--background-darker);
+  color: var(--text-light);
+  padding: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.custom-table tbody td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  color: var(--text-light);
+}
+
+/* Blog Section */
+.custom-media {
+  background: var(--background-dark);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.custom-media .img {
+  width: 200px;
+  min-width: 200px;
+}
+
+.custom-media .img img {
+  border-radius: 5px;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.custom-media .text {
+  padding-left: 20px;
+}
+
+.custom-media .meta {
+  color: var(--primary-color);
+  font-size: 0.9rem;
+}
+
+.custom-media h3 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.custom-media h3 a {
+  color: var(--text-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.custom-media h3 a:hover {
+  color: var(--primary-color);
+}
+
+.custom-media p {
+  color: #999;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .custom-media {
+    flex-direction: column;
+  }
+  
+  .custom-media .img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .custom-media .text {
+    padding-left: 0;
+  }
+  
+  .team-1 img, .team-2 img {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+/* Button Styles */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #cc1a3d;
+  border-color: #cc1a3d;
+  transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.feature-card, .custom-media, .widget-next-match {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Site Background */
+.site-wrap {
+  background: var(--background-dark);
+}
+
+/* Section Backgrounds */
+.site-section {
+  background: var(--background-darker);
+}
+
+.bg-dark {
+  background: var(--background-darker) !important;
+} 
