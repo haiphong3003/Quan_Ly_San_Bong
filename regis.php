@@ -412,6 +412,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <script src="js/jquery.mb.YTPlayer.min.js"></script>
     <script src="js/main.js"></script>
 
-    <?php include 'chatbox.php'; ?>
+
 </body>
 </html>
